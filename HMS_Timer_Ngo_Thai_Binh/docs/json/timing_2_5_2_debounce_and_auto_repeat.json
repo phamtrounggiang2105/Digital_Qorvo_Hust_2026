@@ -1,0 +1,16 @@
+{
+  "signal": [
+    {"name": "clk (1MHz)", "wave": "p..................."},
+    {"name": "pulse_1khz (1kHz)", "wave": "01010101010101010101"},
+    {"name": "btn_in (async)", "wave": "0.101.1............."},
+    {"name": "meta_btn", "wave": "0..101.1............"},
+    {"name": "sync_btn", "wave": "0...101.1...........", "node": "...a"},
+    {"name": "timer_cnt[4:0]", "wave": "=...=======...=======", "data": ["0", "0", "0", "1", "2", "...", "19", "0", "0", "0", "0"]},
+    {"name": "debounced_btn", "wave": "0..........1........"},
+    {"name": "btn_event (1-cycle)", "wave": "0..........10......."}
+  ],
+  "head": {
+    "text": "HMS_Timer Timing: Two-Way Button Debounce (20ms) and Single-Event Pulse",
+    "tick": 0
+  }
+}
